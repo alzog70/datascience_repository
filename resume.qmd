@@ -1,89 +1,85 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Alex Zaugg's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# [Your Name]
+Computer Science Student, Sales Professional, Team Leader
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:[your email]">[your email]</a>
+| Rexburg, Idaho
 </div>
 
 
 ## Currently
 
-Standing on the shoulders of giants
+Developing technical, leadership, and business skills through academic work, professional experience, and community service.
+
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Computer science fundamentals, sales enablement, customer service, leadership training, and team collaboration.
 
 
-### Research interests
+### Interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Software development, business strategy, content creation, teaching, and community leadership.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Expected April 2027`  
+__Brigham Young University–Idaho__  
+Bachelor of Computer Science
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+**Academic Project – Business Fundamentals (Capsim Simulation)**  
+- Managed a virtual company as part of a team in the Capsim business simulation.  
+- Achieved over $200,000,000 in sales through strategic decision-making.  
+- Helped the team secure a 23% market share by analyzing and applying business strategies.
 
 
+## Experience
 
-## Awards
+`April 2027`  
+__Professional Sales Teacher Aid__, Brigham Young University–Idaho, Rexburg, Idaho  
+- Role‑played as a buyer in more than 50 student sales role‑plays to improve student performance.  
+- Collaborated with multiple Teacher Aids to enhance the learning experience for students.
 
-`2012`
-President, *Royal Society*, London, UK
+`September 2024 – Present`  
+__Facility Attendant__, Monster Bounce, Rexburg, Idaho  
+- Assisted hundreds of attendees with ticket purchases and park services.  
+- Ensured safety and compliance in recreation areas for extended periods.
 
-Associate, *French Academy of Science*, Paris, France
+`August – September 2024`  
+__Facility Attendant__, Monster Bounce, Twin Falls, Idaho  
+- Supported daily operations and customer interactions during peak season.
 
+`June 2021 – December 2021`  
+__Trainer__, Chick‑fil‑A, Twin Falls, Idaho  
+- Completed the Leadership Development Program to prepare for training new employees.  
+- Helped maintain product quality standards, contributing to a 4.5‑star customer satisfaction rating.  
+- Improved team productivity by 50% through communication and teamwork.
 
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+`May 2018 – September 2021`  
+__Lawn Care Manager (Self‑Employed)__, Twin Falls, Idaho  
+- Maintained equipment for multiple weekly lawn‑care jobs.  
+- Managed client relationships and communicated weekly to ensure satisfaction.  
+- Maintained a consistent schedule, completing 95% of lawns each week.
 
 
+## Volunteer Experience
 
-<!-- ### Footer
+`January 2022 – December 2023`  
+__Full‑Time Missionary__, The Church of Jesus Christ of Latter‑day Saints, Philadelphia, Pennsylvania  
+- Trained three new missionaries, developing leadership, teaching, and communication skills.  
+- Supervised a group of eight missionaries, helping them set and achieve goals.  
+- Communicated daily with individuals from diverse backgrounds to support personal and group progress.
 
-Last updated: May 2013 -->
+
+## Additional Skills and Awards
+
+- Content creation: video production, editing, Adobe Illustrator  
+- Programming: Python, HTML, CSS  
+- Recipient of the Brigham Young University–Idaho Scholarship  
+- Performed leading roles in multiple Ovation Performing Arts productions  
+- Lead cellist in the Twin Falls Orchestra; mentored younger musicians
