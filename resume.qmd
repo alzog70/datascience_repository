@@ -2,11 +2,11 @@
 layout: cv
 title: Alex Zaugg's CV
 ---
-# [Your Name]
+# Alex Zaugg
 Computer Science Student, Sales Professional, Team Leader
 
 <div id="webaddress">
-<a href="mailto:[your email]">[your email]</a>
+<a href="mailto:[your email]">zau23004@byui.edu</a>
 | Rexburg, Idaho
 </div>
 
